@@ -110,4 +110,4 @@ GitHub Actions builds the frontend, runs PHP tests, starts a seeded demo, and ru
 
 ## Credits and license
 
-Built with [Laravel](https://laravel.com/docs) and [Mazer](https://github.com/zuramai/mazer). Their packages and assets retain their respective licenses. No root project `LICENSE` file is included; contact the repository owner about reuse of application code.
+Built with [Laravel](https://laravel.com/docs) and [Mazer](https://github.com/zuramai/mazer). Their packages and assets retain their respective licenses. Original application code is available under the [MIT License](LICENSE); third-party packages and assets retain their respective licenses.
